@@ -1,0 +1,29 @@
+<style>
+        /* Osnovni stil stranice */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f9;
+            color: #333333;
+            margin: 40px;
+        }
+
+        /* Glavni naslov */
+        h1 {
+            font-weight: 700;
+            font-style: normal;
+            color: #2a4d69;
+            background-color: #dbe9f4;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        /* Odlomci teksta */
+        p {
+            font-weight: 400;
+            font-style: italic;
+            background-color: #ffffff;
+            color: #444444;
+            padding: 10px 15px;
+            margin-top: 15px;
+            border-left: 4px solid #2a4d69;
+        }
